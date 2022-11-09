@@ -1,9 +1,10 @@
 # Provision new environment 
+Here we are going to show you how to provision a new environment
 
 ## Provision storage stack
 1. Required: AWS Credentials
 
-    Make sure the AWS credentials are set up on github action secrets. 
+    Make sure the AWS credentials are set up on Github action secrets. 
     Here they are:
 
         * AWS_ACCESS_KEY_ID
@@ -47,5 +48,17 @@
     
     As for the cd-storage, run the cd-compute on the branch you want to provision.
 
+***
 
+## Provision event stack
+1. Required: AWS Credentials
+
+ Refers to (1) in provision storage
+
+2. Expected inputs: 
+
+  The expected inputs are the same that are expected in the provision of compute-stack.
+
+3. Run the cd-event on GHA
  
+  As for the cd-storage, run the cd-event on the branch you want to provision.
