@@ -53,11 +53,11 @@ Here we are going to show you how to provision a new environment
 ## Provision event stack
 1. Required: AWS Credentials
 
- Refers to (1) in provision storage
+     Refers to (1) in provision storage
 
 2. Expected inputs: 
 
- These parameters should be stored in AWS Parameter Store: 
+    These parameters should be stored in AWS Parameter Store: 
 
     * DeadLetterQueueUrl : /bpartners/{Env}/sqs/dead-letter-queue-url
     * EventBridgeBusName : /bpartners/{Env}/eventbridge/bus-name
@@ -66,4 +66,4 @@ Here we are going to show you how to provision a new environment
 
 3. Run the cd-event on GHA
  
-  As for the cd-storage, run the cd-event on the branch you want to provision.
+     As for the cd-storage, run the cd-event on the branch you want to provision.
