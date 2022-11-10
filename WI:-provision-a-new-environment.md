@@ -57,7 +57,11 @@ Here we are going to show you how to provision a new environment
 
 2. Expected inputs: 
 
-  The expected inputs are the same that are expected in the provision of compute-stack.
+ These parameters should be stored in AWS Parameter Store: 
+    * DeadLetterQueueUrl : /bpartners/{Env}/sqs/dead-letter-queue-url
+    * EventBridgeBusName : /bpartners/{Env}/eventbridge/bus-name
+    * MailBoxQueueUrl : /bpartners/{Env}/sqs/mailbox-queue-url
+
 
 3. Run the cd-event on GHA
  
