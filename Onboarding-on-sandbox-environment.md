@@ -14,4 +14,4 @@ In the sandbox environment, you can simulate the verification process status in 
 * Step 4 :  
 At first login, we will ask you to approve the General terms of use of BPartners. While it is not approved, you can not access your account.  
 
-Now enjoy!
+Now enjoy !
