@@ -67,7 +67,7 @@ Vous pouvez consulter la liste des marketplaces dans l'onglet `Mes marketplaces`
 
 ## Virements et transactions
 
-❗️**Notez que pour pouvoir utiliser cette fonctionnalité, votre compte doit obligatoirement déjà être activé.**❗️
+❗️Notez que pour pouvoir utiliser cette fonctionnalité, votre compte doit obligatoirement déjà être activé.❗️
 
 ### Effectuer un nouveau virement
 
@@ -86,7 +86,7 @@ Actuellement dans notre environnement preprod, nous sommes en train de résoudre
 
 ## Devis et factures
 
-❗️**Notez que pour pouvoir utiliser cette fonctionnalité, votre compte doit obligatoirement déjà être activé.**❗️
+❗️Notez que pour pouvoir utiliser cette fonctionnalité, votre compte doit obligatoirement déjà être activé.❗️
 
 Pour créer un devis ou une facture, vous devez vous rendre dans l'onglet `Devis / factures`, ensuite suivez les démarches. 
 
