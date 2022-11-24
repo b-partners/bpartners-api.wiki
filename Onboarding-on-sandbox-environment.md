@@ -1,8 +1,8 @@
 # Get started 🚀
 
 * Step 1 :  
-Above all, create a new user on the [Swan sandbox dashboard](https://dashboard.swan.io) and choose it. You can do that on the `Developers > Sandbox users > New` tab.  
-Note that you should repet this process before each time you want to onboard a new user. In the live environment, this process is not required.
+Above all, create a new user on the [Swan sandbox dashboard](https://dashboard.swan.io) linked to the environment and choose it. You can do that on the `Developers > Sandbox users > New` tab.  
+Note that you should repeat this process before each time you want to onboard a new user. In the live environment, this process is not required.
 
 * Step 2 :  
 Go to [BPartners dashboard](https://dashboard-preprod.bpartners.app/) and click the link just above the login button to create the your new account. Complete the process, then you will be redirected automatically to our dashboard.
