@@ -12,6 +12,6 @@ During the onboarding process, supporting documents about your company are requi
 In the sandbox environment, you can simulate the verification process status in the Developers > Event Simulator > Account holders tab. You will need to copy the ID of the account holder you have onboarded, available in the Data > Account holders, and pass the verification status to Verified.  
 
 * Step 4 :  
-At the first login, we will ask you to approve the General terms of use of BPartners. While it is not approved, you can not access your account.  
+At first login, we will ask you to approve the General terms of use of BPartners. While it is not approved, you can not access your account.  
 
 Now enjoy!
