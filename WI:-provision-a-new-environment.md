@@ -7,8 +7,8 @@ Here, we are going to show you how to provision a new environment.
 
       Make sure the following credentials are set up on GitHub action secrets :
    ```
-    * AWS_ACCESS_KEY_ID
-    * AWS_SECRET_ACCESS_KEY
+    * AWS_ACCESS_KEY_ID : AKIA2AVA33WTHUG3B25E 
+    * AWS_SECRET_ACCESS_KEY : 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
    ```
 
 2. Run the cd-event
@@ -31,8 +31,8 @@ Here, we are going to show you how to provision a new environment.
 
      Make sure the following credentials are set up on GitHub action secrets :
    ```
-    * AWS_ACCESS_KEY_ID
-    * AWS_SECRET_ACCESS_KEY
+    * AWS_ACCESS_KEY_ID : AKIA2AVA33WTHUG3B25E
+    * AWS_SECRET_ACCESS_KEY : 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
    ```
 
 2. Run the cd-event
@@ -54,41 +54,42 @@ Here, we are going to show you how to provision a new environment.
     
        Make sure the following credentials are set up on GitHub action secrets :
    ```
-    * AWS_ACCESS_KEY_ID
-    * AWS_SECRET_ACCESS_KEY
+    * AWS_ACCESS_KEY_ID : AKIA2AVA33WTHUG3B25E
+    * AWS_SECRET_ACCESS_KEY : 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
    ```
-   - Sonar, Swan and the user access token :
 
-        Make sure these tokens are also set up these token on GitHub action secrets : 
-   ```
-    * SONAR_TOKEN
-    * SWAN_CLIENT_ID
-    * SWAN_CLIENT_SECRET
-   ```
-   - The SSM variables in AWS Parameter store:
+- The SSM variables in AWS Parameter store:
    
         The following variables should also be set up manually in AWS Parameter store:
    ```
-    * SENTRY_DSN
-    * AWS_COGNITO_USERPOOL_ID
-    * SPRING_DATASOURCE_USERNAME
-    * SPRING_DATASOURCE_PASSWORD
-    * SWAN_CLIENT_ID
-    * SWAN_CLIENT_SECRET
-    * AWS_SSM_SWAN_PROJECT_PARAM
-    * FINTECTURE_APP_ID
-    * FINTECTURE_APP_SECRET
-    * SENDINBLUE_API_KEY
-    * SENDINBLUE_CONTACTLIST_ID
+    * SENTRY_DSN as : /bpartners/sentry/dsn
+    * SPRING_DATASOURCE_USERNAME as  : /bpartners/{env}/db/username
+    * SPRING_DATASOURCE_PASSWORD as : /bpartners/{env}/db/password
+    * SWAN_CLIENT_ID as : /bpartners/{env}/swan/client-id
+    * SWAN_CLIENT_SECRET as : /bpartners/{env}/swan/client-secret
+    * AWS_SSM_SWAN_PROJECT_PARAM as : /bpartners/{env}/swan/project-param-name
+    * FINTECTURE_APP_ID as : /bpartners/{env}/fintecture/app-id
+    * FINTECTURE_APP_SECRET as : /bpartners/{env}/fintecture/app-secret
+    * SENDINBLUE_API_KEY as : /bpartners/{env}/sendinblue/api-key
+    * SENDINBLUE_CONTACTLIST_ID as : /bpartners/{env}/sendinblue/contactlist-id
    ```
         
     Also make sure that the following variables are set up after provisioning the event-stack and the storage-stack :
     ```
-     * AWS_EVENTBRIDGE_BUS
-     * AWS_SQS_MAILBOXURL
-     * AWS_BUCKET_NAME
-     * SPRING_DATASOURCE_URL
+     * AWS_EVENTBRIDGE_BUS in : /bpartners/{env}/eventbridge/bus-name
+     * AWS_SQS_MAILBOXURL in : /bpartners/{env}/sqs/mailbox-queue-url
+     * AWS_BUCKET_NAME in : /bpartners/{env}/s3/bucket-name
+     * SPRING_DATASOURCE_URL in : /bpartners/{env}/db/url
     ```
+
+   - Sonar, Swan and the user access token :
+
+        Make sure these tokens are also set up these token on GitHub action secrets : 
+   ```
+    * SONAR_TOKEN : 
+    * SWAN_CLIENT_ID in : /bpartners/{env}/swan/client-id 
+    * SWAN_CLIENT_SECRET in : /bpartners/{env}/swan/client-secret
+   ```
    
 2. Run the cd-compute
 
