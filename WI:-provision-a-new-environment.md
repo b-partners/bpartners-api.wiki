@@ -88,7 +88,8 @@ Here, we are going to show you how to provision a new environment.
        * SWAN_CLIENT_ID in : /bpartners/{env}/swan/client-id 
        * SWAN_CLIENT_SECRET in : /bpartners/{env}/swan/client-secret
    
-   
+   - Check if for the environment you want to provision, the listenerRuleAvailablePriority is set in cd-compute.yml. Otherwise, you must first set it before running the cd-compute. Also make sure that the value is other than as set for the other envrionments.
+
 2. Run the cd-compute
 
     Run the CD Compute action on the environment you want to provision.
