@@ -85,7 +85,7 @@ Here, we are going to show you how to provision a new environment.
 
         Make sure these tokens are also set up these token on GitHub action secrets : 
    ```
-    * SONAR_TOKEN : 
+    * SONAR_TOKEN
     * SWAN_CLIENT_ID in : /bpartners/{env}/swan/client-id 
     * SWAN_CLIENT_SECRET in : /bpartners/{env}/swan/client-secret
    ```
