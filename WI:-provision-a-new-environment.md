@@ -7,9 +7,8 @@ Here, we are going to show you how to provision a new environment.
 
       Make sure the following credentials are set up on GitHub action secrets :
    ```
-    * AWS_ACCESS_KEY_ID : AKIA2AVA33WTHUG3B25E 
-    * AWS_SECRET_ACCESS_KEY : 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
-   ```
+    * AWS_ACCESS_KEY_ID
+    * AWS_SECRET_ACCESS_KEY
 
 2. Run the cd-event
 
@@ -31,8 +30,8 @@ Here, we are going to show you how to provision a new environment.
 
      Make sure the following credentials are set up on GitHub action secrets :
    ```
-    * AWS_ACCESS_KEY_ID : AKIA2AVA33WTHUG3B25E
-    * AWS_SECRET_ACCESS_KEY : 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
+    * AWS_ACCESS_KEY_ID
+    * AWS_SECRET_ACCESS_KEY
    ```
 
 2. Run the cd-event
@@ -54,24 +53,24 @@ Here, we are going to show you how to provision a new environment.
     
        Make sure the following credentials are set up on GitHub action secrets :
    ```
-    * AWS_ACCESS_KEY_ID : AKIA2AVA33WTHUG3B25E
-    * AWS_SECRET_ACCESS_KEY : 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
+    * AWS_ACCESS_KEY_ID
+    * AWS_SECRET_ACCESS_KEY
    ```
 
 - The SSM variables in AWS Parameter store:
    
         The following variables should also be set up manually in AWS Parameter store:
    ```
-    * SENTRY_DSN as : /bpartners/sentry/dsn
+    * SENTRY_DSN as : /bpartners/sentry/dsn from [Sentry](https://sentry.io/settings/bpartners/projects/)
     * SPRING_DATASOURCE_USERNAME as  : /bpartners/{env}/db/username
     * SPRING_DATASOURCE_PASSWORD as : /bpartners/{env}/db/password
-    * SWAN_CLIENT_ID as : /bpartners/{env}/swan/client-id
-    * SWAN_CLIENT_SECRET as : /bpartners/{env}/swan/client-secret
-    * AWS_SSM_SWAN_PROJECT_PARAM as : /bpartners/{env}/swan/project-param-name
+    * SWAN_CLIENT_ID as : /bpartners/{env}/swan/client-id from [Swan](https://swan.io/)
+    * SWAN_CLIENT_SECRET as : /bpartners/{env}/swan/client-secret from [Swan](https://swan.io/)
+    * AWS_SSM_SWAN_PROJECT_PARAM as : /bpartners/{env}/swan/project-param-name from [Swan](https://swan.io/)
     * FINTECTURE_APP_ID as : /bpartners/{env}/fintecture/app-id
     * FINTECTURE_APP_SECRET as : /bpartners/{env}/fintecture/app-secret
-    * SENDINBLUE_API_KEY as : /bpartners/{env}/sendinblue/api-key
-    * SENDINBLUE_CONTACTLIST_ID as : /bpartners/{env}/sendinblue/contactlist-id
+    * SENDINBLUE_API_KEY as : /bpartners/{env}/sendinblue/api-key from [Sendinblue](https://sendinblue.com/)
+    * SENDINBLUE_CONTACTLIST_ID as : /bpartners/{env}/sendinblue/contactlist-id from [Sendinblue](https://sendinblue.com/)
    ```
         
     Also make sure that the following variables are set up after provisioning the event-stack and the storage-stack :
