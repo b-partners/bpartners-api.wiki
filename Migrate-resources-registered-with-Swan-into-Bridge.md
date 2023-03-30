@@ -11,7 +11,7 @@ If user entity does not still have an email or have a bad associated email, chan
 # Authenticate with Cognito and retrieve account and transactions from Bridge (2)
 
 - Create a new user to Bridge through API. You can do it manually ([https://docs.bridgeapi.io/reference/create-a-user](https://docs.bridgeapi.io/reference/create-a-user))or use the `BridgeAPI.createUser` method and run it locally in the `BridgeIT`. Don't forget to persist the provided `password` and the returned `uuid` in the database.  
-⚠️ Note ! For now, our API does not implement users creation. When it will be done, you can ignore the process below. ⚠️
+⚠️ Note ! For now, our API does not implement users creation. When it will be done, you can ignore the process earlier. ⚠️
 
 - Create a bank connection to Bridge through API. It is called `Item` in the Bridge context. You can do it manually ([https://docs.bridgeapi.io/reference/connect-an-item](https://docs.bridgeapi.io/reference/connect-an-item)) or use the `BridgeAPI.initiateBankConnection` method and run it locally in the `BridgeIT`.  
 Follow the returned link and terminate the process, you should be redirected to our dashboard once it will be done.  
