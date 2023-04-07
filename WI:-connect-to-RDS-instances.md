@@ -4,7 +4,7 @@ Our RDS instances are not publicly accessible: [connect to BPartners AWS via VPN
 
 ## 2. Connect to BPartners Bastion
 
-BPartners Bastion is the EC2 instance that is deployed in the public subnet, from where you can access the public subnet.
+BPartners Bastion is the EC2 instance that is deployed in the public subnet, from where you can access the private subnet.
 In a totally clean architecture, it should be a super strong instance, exceptionally hardened as it is publicly exposed.
 
 However for simplicity, we decided to use the OpenVPN server as Bastion.
