@@ -1,6 +1,6 @@
 ## 1. Connect to BPartners AWS
 
-RDS are not publicly accessible: [connect to BPartners AWS via VPN](https://github.com/b-partners/bpartners-api/wiki/WI:-establish-VPN-to-BPartners-AWS) first.
+Our RDS instances are not publicly accessible: [connect to BPartners AWS via VPN](https://github.com/b-partners/bpartners-api/wiki/WI:-establish-VPN-to-BPartners-AWS) first.
 
 ## 2. Connect to BPartners Bastion
 
