@@ -21,8 +21,8 @@ vpn-keypair.pem can be found in AWS SSM by looking for /bpartners/vpn
 
 A simple dig /!\ from the Bastion (otherwise you will get public IPs) /!\ is enough:
 ```
-$ dig preprod-storage-bpartners-database-tqxglg3fziv2.cqcxfm28ni4g.eu-west-3.rds.amazonaws.com
-> ec2-13-39-78-253.eu-west-3.compute.amazonaws.com. 20 IN	A 172.31.19.175
+$ dig preprod-storage-bpartners-database-kjdokzeajcwl.cqcxfm28ni4g.eu-west-3.rds.amazonaws.com
+> ec2-13-39-78-253.eu-west-3.compute.amazonaws.com. 20 IN	A 172.31.17.251
 ```
 
 3.2. Use your favorite tool to connect to that private IP address (do /!\ not /!\ use the Amazon URL, as it will be translated to a public IP and you won't get into the private subnet)
