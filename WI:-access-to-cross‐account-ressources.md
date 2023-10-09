@@ -1,0 +1,1 @@
+https://repost.aws/knowledge-center/cross-account-access-iam
