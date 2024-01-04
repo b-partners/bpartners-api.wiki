@@ -48,8 +48,19 @@ And it will regenerate the project, with update _POJA_ features.
 As on our project, we have some custom configurations (especially for our tests), we have to make or ignore some changes.
 
 Ignore changes on the following files:
+
+**Ignore the changes on this file because POJA will generate a new empty file**
+* doc/api.yml
+
+**Ignore changes on theses files because we use custom github runners**
+* .github/workflows/cd-compute.yml
+* .github/workflows/ci.yml
+
+**These 4 classes must extends _MockedThirdParties_ instead of directly _FacadeIT_**
+* src/test/java/app/bpartners/api/endpoint/event/EventConsumerIT.java
 * src/test/java/app/bpartners/api/unit/objectMapper/ObjectMapperTest.java
 * src/test/java/app/bpartners/api/unit/SqsMessageAckTyperTest.java
 * src/test/java/app/bpartners/api/endpoint/rest/controller/HealthControllerIT.java
 
-**These classes must extends _MockedThirdParties_ instead of directly _FacadeIT_** 
+
+
