@@ -39,7 +39,8 @@ Now to upgrade POJA, you have to run the following command:
       --with-own-vpc=true \
       --with-gen-clients=true \
       --custom-java-repositories=poja-custom-java-repositories.txt \
-      --with-snapstart=true
+      --with-snapstart=true \
+      --ses-source=contact@bpartners.app
 ```
 Or simply:
 
