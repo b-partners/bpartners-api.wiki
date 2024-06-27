@@ -13,36 +13,13 @@ First of all, you need to get the project on your local machine.
 ```
 
 ## 2. Install or Update POJA-CLI
+Actually, _POJA-CLI_ is private, so in order to have access to it, contact the administrator for needed credentials.
+
+
 To install or update _POJA-CLI_, you can refer to the following [documentation](https://pypi.org/project/poja/).
 
 ## 3. Upgrade POJA
 Now to upgrade POJA, you have to run the following command:
-
-```sh
-    cd bpartners-api   
-
-    python -m poja \
-      --app-name=bpartners \
-      --package-full-name=app.bpartners.api \
-      --region=eu-west-3 \
-      --ssm-sg-id=/bpartners/sg/id \
-      --ssm-subnet1-id=/bpartners/private/subnet1/id \
-      --ssm-subnet2-id=/bpartners/private/subnet2/id \
-      --output-dir=. \
-      --custom-java-deps=poja-custom-java-deps.txt \
-      --custom-java-env-vars=poja-custom-java-env-vars.txt \
-      --with-database=non-poja-managed-postgres \
-      --jacoco_min_coverage=\"0.2\" \
-      --with_publish_to_npm_registry=true \
-      --ts_client_default_openapi_server_url=api.prod.bpartners.app \
-      --ts_client_api_url_env_var_name=REACT_APP_BPARTNERS_API_URL \
-      --with-own-vpc=true \
-      --with-gen-clients=true \
-      --custom-java-repositories=poja-custom-java-repositories.txt \
-      --with-snapstart=true \
-      --ses-source=contact@bpartners.app
-```
-Or simply:
 
 ```sh
     cd bpartners-api
@@ -56,21 +33,6 @@ And it will regenerate the project, with update _POJA_ features.
 
 ## 4. Review changes
 As on our project, we have some custom configurations (especially for our tests), we have to make or ignore some changes.
-
-Ignore changes on the following files:
-
-**Ignore the changes on this file because POJA will generate a new empty file**
-* doc/api.yml
-
-**Ignore changes on theses files because we use custom github runners**
-* .github/workflows/cd-compute.yml
-* .github/workflows/ci.yml
-
-**These 4 classes must extends _MockedThirdParties_ instead of directly _FacadeIT_**
-* src/test/java/app/bpartners/api/endpoint/event/EventConsumerIT.java
-* src/test/java/app/bpartners/api/unit/objectMapper/ObjectMapperTest.java
-* src/test/java/app/bpartners/api/unit/SqsMessageAckTyperTest.java
-* src/test/java/app/bpartners/api/endpoint/rest/controller/HealthControllerIT.java
 
 And that's it 🎇 !
 
