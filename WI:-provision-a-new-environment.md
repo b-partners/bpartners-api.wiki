@@ -21,6 +21,7 @@ Then, configure the following parameters in SSM:
 
 ## II - Setup Database Creation Configurations
 Once the Network is configured, you will need to set the following parameters:
+
     > /bpartners/${Env}/db/username: this is where we are going to set the database Master Username
     > /bpartners/${Env}/db/password: this is where we are going to set the database Master Password
 
@@ -46,3 +47,25 @@ The following variables are also to be set:
     > `CODEARTIFACT_DOMAIN_NAME` and `CODEARTIFACT_REPOSITORY_NAME`: refer to the AWS Codeartifact domain name and repository name where we will deploy the typescript-client later
 
     > `SONAR_ORG`, `SONAR_PJ_KEY` and `SONAR_PJ_NAME`: to specify the sonar organisation name, the project key and the project name
+
+## III - Configure env variables
+If needed, you have to create the parameters related to the environment variables and set them in _POJA_ too.
+
+To add a new environment variable, you will have to do the followings:
+    
+    > Add the environment variable in `poja-custom-java-env-vars.txt` like the following (you can refer to an SSM parameter or directly set the value inline there.
+
+```
+    SPRING_DATASOURCE_URL: !Sub '{{resolve:ssm:/bpartners/${Env}/db/url}}'
+    SPRING_DATASOURCE_USERNAME: !Sub '{{resolve:ssm:/bpartners/${Env}/db/username}}'
+    SPRING_DATASOURCE_PASSWORD: !Sub '{{resolve:ssm:/bpartners/${Env}/db/password}}'
+```
+
+    > Regenerate poja by running: 
+      python -m poja --github-username=<?poja-gh-username> --github-token=<?poja-gh-token> --output-dir=. --poja-conf=poja.yml
+    > Configure the SSM Parameter if needed and that's it.
+
+## IV - Deploy the application
+The application deployment is already taken in charge by poja, you will just have to push the code in the repository either in preprod or prod branch and the related environment will be created. 
+
+Alternately, you could configure a custom domain name for the application in API Gateway.
